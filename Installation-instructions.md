@@ -11,10 +11,6 @@ In order to access these packages using your favorite package manager, execute t
 
 Next, add the package download location corresponding to your distribution to the /etc/apt/sources.list file (as root):
 
-Debian Buster:
-
-      deb http://deb.scisoft.net/debian buster main
-      deb-src http://deb.scisoft.net/ubuntu/debian buster main
 
 Ubuntu Bionic 18.04:
 
@@ -26,6 +22,10 @@ Ubuntu Eoan 19.10:
     deb [arch=amd64] http://deb.scisoft.net/ubuntu eoan stable
     deb-src http://deb.scisoft.net/ubuntu eoan stable
 
+Debian Buster:
+
+      deb http://deb.scisoft.net/debian buster main
+      deb-src http://deb.scisoft.net/ubuntu/debian buster main
 
 When the sources.list file contains the correct download locations, update the apt cache by running:
 
