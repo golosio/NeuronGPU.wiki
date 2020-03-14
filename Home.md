@@ -10,8 +10,7 @@ For the installation, follow the instructions in the file INSTALL_README
 
 To start using it,, have a look at the examples in the python/examples and c++/examples folders.
 
-
-# NeuronGPU software specifications
+## NeuronGPU software specifications
 * Simulated neuron models: different multisynapse AdEx models with current or conductance based synapses, and two user definable models.
 * Simulated devices: Poisson signal generator, spike generator, multimeter, spike detector, parrot neuron.
 * Synapse model: standard synapse, STDP (spike timing dependent plasticity), test synapse model
