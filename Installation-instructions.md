@@ -1,5 +1,5 @@
 * **[Linux binary packages](#linux): [Debian and Ubuntu](#debian-and-ubuntu)** [Fedora, Centos and Scientific Linux](#fedora-centos-and-scientific-linux)
-* **[macOS](#macos)**
+* **[macOS High Sierra](#macos)**
 * **[Compiling from source](#compiling-from-source)**
 
 ### Debian and Ubuntu
