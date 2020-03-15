@@ -26,7 +26,7 @@ NeuronGPU is released under the terms of the [GPLv3](http://www.gnu.org/copyleft
 
 As is true for all non-trivial software, NeuronGPU is not free of bugs. We try and fix bugs in every released version. In order to do this, we would like to ask all users to open issues on [GitHub](https://github.com/golosio/NeuronGPU/issues) for their bugreports, which should consist of the input-files that provoke the bug.
 
-The software package is being developed at the University of Cagliar by Bruno Golosio (golosio@unica.it).
+The software package is being developed at the University of Cagliari by Bruno Golosio (golosio@unica.it).
 
 ## Table of contents
 
