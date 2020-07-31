@@ -9,7 +9,7 @@
 #### Recommended packages:
 - OpenMP binary and development package
 #### Packages needed for using Python interface
-- Python 2
+- Python 2 and/or Python 3
 - Python - matplotlib
 #### Packages needed for using MPI:
 - OpenMPI binary and development package
@@ -19,7 +19,9 @@
 On a terminal, cd to the folder where you unpacked the tarball, and type:
 
 > ./configure
+
 > make
+
 > sudo make install
 
 NOTE: if you downloaded the package from the git repository, before the "./configure command type:
