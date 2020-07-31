@@ -1,4 +1,4 @@
-* **[Generic linux/unix systems](#generic)**
+* **[Generic linux/unix systems](#Generic linux/unix systems)**
 * **[Ubuntu](#ubuntu)**
 * **[macOS High Sierra](#macos)**
 
