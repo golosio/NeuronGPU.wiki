@@ -1,8 +1,8 @@
-* **[Generic linux/unix systems](#generic-linux-unix-systems)**
+* **[Generic linux or unix systems](#generic-linux-unix-systems)**
 * **[Ubuntu](#ubuntu)**
 * **[macOS High Sierra](#macos)**
 
-### Generic linux unix systems
+### Generic linux or unix systems
 #### Mandatory packages:
 - NVIDIA drivers
 - NVIDIA CUDA development toolkit
@@ -24,9 +24,11 @@ make
 sudo make install
 ```
 
-NOTE: if you downloaded the package from the git repository, before the "./configure command type:
+NOTE: if you downloaded the package from the git repository, before the "./configure" command type:
 
-> autoreconf -i
+```
+autoreconf -i
+```
 
 and then the same commands written above.
 For support: golosio@unica.it
@@ -34,23 +36,31 @@ For support: golosio@unica.it
 ### Ubuntu
 To install all the necessary packages, open a terminal and type:
 
-> sudo apt update
-> sudo apt install nvidia-cuda-toolkit openmpi-bin libopenmpi-dev libomp-dev python python-matplotlib python-mpi4py
+```
+sudo apt update
+sudo apt install nvidia-cuda-toolkit openmpi-bin libopenmpi-dev libomp-dev python python-matplotlib python-mpi4py
+```
 
 Then cd to the folder where you unpacked the tarball, and type:
 
->./configure
->make
->sudo make install
+```
+./configure
+make
+sudo make install
+```
 
 ### MacOS
 If you have not installed it yet, you must install clang. Open a terminal and type:
 
-> xcode-select --install
+```
+xcode-select --install
+```
 
 If you have not installed it yet, install Homebrew with the command:
 
-> /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
 
 Install the NVIDIA Web Drivers appropriate for your MacOS version/build number from:
 
@@ -62,24 +72,31 @@ https://docs.nvidia.com/cuda/cuda-installation-guide-mac-os-x/index.html
 
 To verify that the CUDA Drivers and the compiler are installed and loaded correctly, in a terminal window use the commands:
 
-> kextstat | grep -i cuda
-> nvcc -V
+```
+kextstat | grep -i cuda
+nvcc -V
+```
 
 Do not forget to setup CUDA development PATH, by adding the following lines to your .bash_profile file
 
-> export PATH=/Developer/NVIDIA/CUDA-10.2/bin${PATH:+:${PATH}}
-> export DYLD_LIBRARY_PATH=/Developer/NVIDIA/CUDA-10.2/lib\
+```
+export PATH=/Developer/NVIDIA/CUDA-10.2/bin${PATH:+:${PATH}}
+export DYLD_LIBRARY_PATH=/Developer/NVIDIA/CUDA-10.2/lib\
                          ${DYLD_LIBRARY_PATH:+:${DYLD_LIBRARY_PATH}}
+```
 
 Install necessary packages:
 
-> brew install openmpi mpi4py libomp
-> sudo easy_install pip
-> pip install matplotlib numpy
+```
+brew install openmpi mpi4py libomp
+sudo easy_install pip
+pip install matplotlib numpy
+```
 
 Then cd to the folder where you unpacked the tarball, and type:
 
-> ./configure
-> make
-> sudo make install
-
+```
+./configure
+make
+sudo make install
+```
