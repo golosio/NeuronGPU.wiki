@@ -19,18 +19,12 @@
 On a terminal, cd to the folder where you unpacked the tarball, and type:
 
 ```
+autoreconf -i
 ./configure
 make
 sudo make install
 ```
 
-NOTE: if you downloaded the package from the git repository, before the "./configure" command type:
-
-```
-autoreconf -i
-```
-
-and then the same commands written above.
 For support: golosio@unica.it
 
 ### Ubuntu
@@ -44,6 +38,7 @@ sudo apt install nvidia-cuda-toolkit openmpi-bin libopenmpi-dev libomp-dev pytho
 Then cd to the folder where you unpacked the tarball, and type:
 
 ```
+autoreconf -i
 ./configure
 make
 sudo make install
@@ -96,6 +91,7 @@ pip install matplotlib numpy
 Then cd to the folder where you unpacked the tarball, and type:
 
 ```
+autoreconf -i
 ./configure
 make
 sudo make install
