@@ -6,7 +6,7 @@ Can be used in Python, in C++ and in C.
 The MPI communication is also very efficient.
 The python interface is very similar to that of the NEST simulator: the most used commands are practically identical, dictionaries are used to define neurons, connections and synapsis properties in the same way.
 
-For the installation, follow the instructions in the file INSTALL_README
+For the installation, follow the instructions in [Installation instructions](wiki/Installation-instructions)
 
 To start using it,, have a look at the examples in the python/examples and c++/examples folders.
 
@@ -30,7 +30,7 @@ The software package is being developed at the University of Cagliari by Bruno G
 
 ## Table of contents
 
-* **[Download and installation instructions](wiki/Installation-instructions)**
+* **[Installation instructions](wiki/Installation-instructions)**
 * **[User guide](wiki/User-guide)**
 * **[Advanced usage](wiki/Advanced-usage)**
 * **[Examples](wiki/Examples)**
