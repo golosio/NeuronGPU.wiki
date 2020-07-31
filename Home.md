@@ -28,6 +28,9 @@ As is true for all non-trivial software, NeuronGPU is not free of bugs. We try a
 
 The software package is being developed at the University of Cagliari by Bruno Golosio (golosio@unica.it).
 
+### Reference
+Bruno Golosio, Gianmarco Tiddia, Chiara De Luca, Elena Pastorelli, Francesco Simula, Pier Stanislao Paolucci (2020) A new GPU library for fast simulation of large-scale networks of spiking neurons, arXiv:2007.14236 https://arxiv.org/abs/2007.14236
+
 ## Table of contents
 
 * **[Installation instructions](wiki/Installation-instructions)**
