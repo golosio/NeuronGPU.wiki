@@ -1,8 +1,8 @@
-* **[Generic linux/unix systems](#Generic-linux/unix-systems)**
+* **[Generic linux/unix systems](#generic-linux-unix-systems)**
 * **[Ubuntu](#ubuntu)**
 * **[macOS High Sierra](#macos)**
 
-### Generic linux/unix systems
+### Generic linux unix systems
 #### Mandatory packages:
 - NVIDIA drivers
 - NVIDIA CUDA development toolkit
