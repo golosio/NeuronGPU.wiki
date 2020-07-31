@@ -18,11 +18,11 @@
 #### Configuration and installation
 On a terminal, cd to the folder where you unpacked the tarball, and type:
 
-> ./configure
-
-> make
-
-> sudo make install
+```
+./configure
+make
+sudo make install
+```
 
 NOTE: if you downloaded the package from the git repository, before the "./configure command type:
 
