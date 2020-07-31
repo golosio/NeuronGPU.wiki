@@ -24,12 +24,9 @@ ngpu.SetStatus(neuron, {"I_e":1000.0}) # set a constant input current
 
 filename = "test.dat" # file where the record will be saved. If empty ("") no file is produced
 
-
 i_neurons = [neuron[0], neuron[1], neuron[2]] # any set of neuron indexes
 
 var_name_arr = ["V_m", "V_m", "V_m"] # variables to be recorded
-
-
 
 i_receptor_arr = [0, 0, 0] # receptor ports from which the variable should be recorded
                            # (0 for scalar variables)
