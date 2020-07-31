@@ -3,6 +3,8 @@
 See the NEST tutorials:
 https://nest-simulator.readthedocs.io/en/nest-2.20.1/tutorials/pynest_tutorial/part_1_neurons_and_simple_neural_networks.html
 
+and the Python examples in the folder python/examples
+
 ### Differences in usage between NeuronGPU and NEST
 All aeif neuron models in NeuronGPU are multisynapse models.
 The number of receptor ports must be specified at neuron creation:
