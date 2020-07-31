@@ -1,42 +1,7 @@
-* **[Linux binary packages](#linux): [Debian and Ubuntu](#debian-and-ubuntu)** [Fedora, Centos and Scientific Linux](#fedora-centos-and-scientific-linux)
+* **[Generic linux/unix systems](#generic)**
+* **[Ubuntu](#ubuntu)**
 * **[macOS High Sierra](#macos)**
-* **[Compiling from source](#compiling-from-source)**
 
-### Debian and Ubuntu
-
-Packages were created for Debian and Ubuntu. Currently the following flavors are supported: Debian Buster, Ubuntu 18.04 (Bionic) and 19.10(Eoan) versions.
-In order to access these packages using your favorite package manager, execute the following command to import our public key:
-
-> curl -sS http://deb.scisoft.net/pubkey.gpg | sudo apt-key add -
-
-Next, add the package download location corresponding to your distribution to the /etc/apt/sources.list file (as root):
-
-
-Ubuntu Bionic 18.04:
-
-    deb [arch=amd64] http://deb.scisoft.net/ubuntu bionic main
-    deb-src http://deb.scisoft.net/ubuntu bionic main
-
-Ubuntu Eoan 19.10:
-
-    deb [arch=amd64] http://deb.scisoft.net/ubuntu eoan stable
-    deb-src http://deb.scisoft.net/ubuntu eoan stable
-
-Debian Buster:
-
-      deb http://deb.scisoft.net/debian buster main
-      deb-src http://deb.scisoft.net/ubuntu/debian buster main
-
-When the sources.list file contains the correct download locations, update the apt cache by running:
-
-> `sudo apt-get update`
-
-After this, one can install XRMC by executing the following command:
-
-> `sudo apt-get install xrmc`
-
-
-## Compiling from source
 ### Generic linux/unix systems
 #### Mandatory packages:
 - NVIDIA drivers
