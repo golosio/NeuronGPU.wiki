@@ -7,10 +7,14 @@ The 5-th order Runge Kutta method gives more accurate solution of the differenti
 The user has to choose the synapse type among one of those already available in the code: either current based with exponential, alpha or delta function, or conductance based with alpha or beta function.
 The corresponding template files are user_m1_psc_exp*, user_m1_psc_alpha*, etc.
 To use them, the user has to overwrite the files user_m1.cu  user_m1.h  user_m1_kernel.h  user_m1_rk5.h. For instance:
+
+```
 cp user_m1_cond_beta.cu user_m1.cu
 cp user_m1_cond_beta.h user_m1.h
 cp user_m1_cond_beta_kernel.h user_m1_kernel.h
 cp user_m1_cond_beta_rk5.h user_m1_rk5.h
+```
+
 Those files must be opened and modified appropriately using a text editor.
 In the file user_m1_kernel.h, in the lines:
 
