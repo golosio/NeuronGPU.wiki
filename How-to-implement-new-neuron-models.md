@@ -101,10 +101,14 @@ After those modifications, the code must be recompiled and reinstalled with the 
 This integration method is faster than the Runge-Kutta but it is less accurate.
 The corresponding template files are user_m1_psc_exp*, user_m1_psc_alpha*, etc.
 To use them, the user has to overwrite the files user_m1.cu  user_m1.h  user_m1_kernel.h  user_m1_rk5.h. For instance:
+
+```
 cp user_m1_iaf_psc_exp.cu user_m1.cu
 cp user_m1_iaf_psc_exp.h user_m1.h
 cp user_m1_iaf_psc_exp_kernel.h user_m1_kernel.h
 cp user_m1_iaf_psc_exp_rk5.h user_m1_rk5.h
+```
+
 Those files must be opened and modified appropriately using a text editor.
 In the file user_m1.h, in the lines:
 
