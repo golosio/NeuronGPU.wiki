@@ -192,7 +192,7 @@ const std::string neuron_model_name[N_NEURON_MODELS] = {
 ```
 
 the user should add the name of the new model.
-In the file neuron_model.cu, after the line:
+In the file neuron_models.cu, after the line:
 
 ```
 #include "user_m2.h"
