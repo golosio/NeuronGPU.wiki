@@ -215,8 +215,29 @@ the user should add a new block, as:
   }
 ```
 where my_model should be replaced by the model name.
+In the file Makefile.am, after the lines
 
-After those modifications, the code must be recompiled and reinstalled.
+```
+$(top_srcdir)/src/user_m2_kernel.h \
+$(top_srcdir)/src/user_m2_rk5.h
+```
+
+add the header files of your new model. After the lines
+
+```
+$(top_srcdir)/src/user_m1.cu \
+$(top_srcdir)/src/user_m2.cu
+```
+
+add the .cu files of your new model.
+
+After those modifications, from the main directory, run
+
+```
+autoreconf -i
+```
+
+then the code must be recompiled and reinstalled following the instructions for compiling from source.
 
 
 
